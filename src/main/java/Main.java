@@ -1,24 +1,21 @@
-import java.util.Scanner;
-
 public class Main {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-
-        System.out.println("Podaj tekst:");
-        String tekst = scanner.nextLine();
-
-        StringBuilder wynik = new StringBuilder();
-
-        for (char c : tekst.toCharArray()) {
-            if (Character.isUpperCase(c)) {
-                wynik.append(Character.toLowerCase(c));
-            } else if (Character.isLowerCase(c)) {
-                wynik.append(Character.toUpperCase(c));
-            } else {
-                wynik.append(c);
+        int width = 10;
+        int height = 5;
+        
+        for (int row = 0; row < height; row++){
+            for (int col = 0; col < width; col++) {
+                if (col == 0 || col == width - 1 || row == 0 || row == height - 1){
+                    System.out.print("*");
+                }
+                else{
+                    System.out.print(" ");
+                }
             }
+            System.out.println();
         }
-
-        System.out.println("Wynik: " + wynik);
     }
 }
+    
+
+            
